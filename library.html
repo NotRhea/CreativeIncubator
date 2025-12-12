@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Art Incubator — Library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="tabs">
+        <a class="tablink" href="index.html">Start</a>
+        <a class="tablink" href="incubator.html">Current Session</a>
+      </div>
+      <div class="tabs-right">
+        <button id="clear-library" class="secondary-button small" type="button">Clear library</button>
+      </div>
+    </header>
+
+    <section class="session-screen">
+      <div class="saved-header">
+        <h2>Past Projects</h2>
+        <p class="panel-text">Saved projects + your saved inspiration live here.</p>
+      </div>
+
+      <div class="saved-grid">
+        <section class="panel">
+          <div class="panel-top-row">
+            <h3>Projects</h3>
+          </div>
+          <div id="projects" class="projects"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-top-row">
+            <h3>Saved Images</h3>
+          </div>
+          <div id="saved-images" class="saved-images"></div>
+
+          <div style="height:14px;"></div>
+
+          <div class="panel-top-row">
+            <h3>Saved Palettes</h3>
+          </div>
+          <div id="saved-palettes" class="saved-palettes"></div>
+        </section>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="library.js"></script>
+</body>
+</html>

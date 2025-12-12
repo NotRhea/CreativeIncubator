@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Art Incubator — Start</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <section class="quiz-screen">
+      <div class="quiz-card">
+        <header class="quiz-header">
+          <div>
+            <p class="tag">AI Art Incubator</p>
+            <h1>Feeling stuck?</h1>
+            <p class="subtitle">
+              Answer a few quick questions. Then you’ll land inside the incubator.
+            </p>
+          </div>
+          <p id="step-indicator" class="step-indicator">Step 1 of 3</p>
+        </header>
+
+        <div id="step-1" class="quiz-step" data-step="1">
+          <p class="label">1 · What are you working on?</p>
+          <div class="chip-row">
+            <button type="button" class="chip active" data-type="visual">Art / Design</button>
+            <button type="button" class="chip chip-disabled">Writing <span class="chip-note">soon</span></button>
+            <button type="button" class="chip chip-disabled">Music <span class="chip-note">soon</span></button>
+            <button type="button" class="chip chip-disabled">Code <span class="chip-note">soon</span></button>
+          </div>
+        </div>
+
+        <div id="step-2" class="quiz-step hidden" data-step="2">
+          <p class="label">2 · What kind of stuck are you?</p>
+          <div id="stuck-row" class="chip-row">
+            <button type="button" class="chip" data-stuck="blank">Blank canvas</button>
+            <button type="button" class="chip" data-stuck="overload">Too many ideas</button>
+            <button type="button" class="chip" data-stuck="finish">Can’t finish / overworking</button>
+          </div>
+        </div>
+
+        <div id="step-3" class="quiz-step hidden" data-step="3">
+          <p class="label">3 · Time & mood</p>
+
+          <div class="split-row">
+            <div class="split-block">
+              <p class="sub-label">How long?</p>
+              <div id="time-row" class="chip-row">
+                <button type="button" class="chip" data-mins="5">5 min</button>
+                <button type="button" class="chip" data-mins="10">10 min</button>
+                <button type="button" class="chip" data-mins="20">20 min</button>
+              </div>
+            </div>
+
+            <div class="split-block">
+              <p class="sub-label">Mood</p>
+              <div id="mood-row" class="chip-row">
+                <button type="button" class="chip" data-mood="calm">Calm</button>
+                <button type="button" class="chip" data-mood="playful">Playful</button>
+                <button type="button" class="chip" data-mood="dramatic">Dramatic</button>
+                <button type="button" class="chip" data-mood="cozy">Cozy</button>
+                <button type="button" class="chip" data-mood="electric">Electric</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="block-note">
+            <p class="sub-label">Project title (optional)</p>
+            <input id="project-title" class="text-input" type="text" placeholder="e.g. Poster series about memory…" />
+          </div>
+        </div>
+
+        <div class="nav-row">
+          <button id="step-back" class="secondary-button" disabled>← Back</button>
+          <button id="step-next" class="primary-button">Next →</button>
+        </div>
+
+        <div class="nav-row" style="margin-top:12px;">
+          <a class="link-button" href="library.html">Past Projects →</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="wizard.js"></script>
+</body>
+</html>

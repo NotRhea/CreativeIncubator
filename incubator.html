@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Art Incubator — Session</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="tabs">
+        <a class="tablink" href="index.html">← Restart</a>
+        <a class="tablink" href="library.html">Past Projects</a>
+        <a class="tablink" href="saved.html" style="display:none"></a>
+      </div>
+      <div class="tabs-right">
+        <button id="save-project" class="secondary-button small" type="button">Save Project</button>
+      </div>
+    </header>
+
+    <section class="session-screen">
+      <header class="session-header">
+        <div>
+          <p class="tag">AI Art Incubator</p>
+          <h1 id="session-title">Art session</h1>
+          <p id="session-meta" class="meta"></p>
+        </div>
+      </header>
+
+      <main class="session-layout">
+        <!-- LEFT -->
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Making prompts</h2>
+            <p class="panel-text">Constraints for this run only. Use them to move.</p>
+          </div>
+
+          <ul id="prompts-list" class="prompts-list"></ul>
+
+          <div class="notes-block">
+            <p class="sub-label">5 directions (type + press Enter)</p>
+            <div class="five-wrap">
+              <input id="five-input" class="five-input" type="text"
+                placeholder="Type a direction… then press Enter (max 5)" autocomplete="off" />
+              <button id="five-clear" class="secondary-button small" type="button">Clear</button>
+            </div>
+            <ul id="five-list" class="five-list"></ul>
+          </div>
+
+          <div class="timer-block">
+            <p class="timer-label">Session timer</p>
+            <div class="timer-row">
+              <span id="timer-display" class="timer-display">00:00</span>
+              <button id="timer-button" class="secondary-button" type="button">Start timer</button>
+            </div>
+          </div>
+
+          <div class="gallery-block">
+            <div class="gallery-top">
+              <div>
+                <p class="timer-label">Work gallery</p>
+                <p class="panel-text">Upload screenshots/photos as you go.</p>
+              </div>
+
+              <button id="upload-work-btn" class="secondary-button small" type="button">Upload</button>
+              <input id="work-file-input" type="file" accept="image/*" multiple class="hidden-file-input" />
+            </div>
+
+            <div id="work-gallery" class="work-gallery"></div>
+          </div>
+        </section>
+
+        <!-- RIGHT -->
+        <section class="right-column">
+          <section class="panel">
+            <h3>Soundtrack</h3>
+            <p class="panel-text">Press play and let this sit under your session.</p>
+            <div class="spotify-wrap">
+              <iframe
+                style="border-radius:0"
+                src="https://open.spotify.com/embed/playlist/37i9dQZF1DWZeKCadgRdKQ?utm_source=generator"
+                width="100%"
+                height="160"
+                frameborder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+              </iframe>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-top-row">
+              <div>
+                <h3>Inspiration strip</h3>
+                <p class="panel-text">Scroll →. Save the ones you like.</p>
+              </div>
+              <button id="shuffle-images" class="secondary-button small" type="button">Shuffle</button>
+            </div>
+
+            <div id="moodstrip" class="moodstrip"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-top-row">
+              <div>
+                <h3>Color palette</h3>
+                <p class="panel-text">Shuffle + save palettes.</p>
+              </div>
+              <div class="row">
+                <button id="save-palette" class="secondary-button small" type="button">Save</button>
+                <button id="shuffle-palette" class="secondary-button small" type="button">Shuffle</button>
+              </div>
+            </div>
+
+            <div id="palette-swatches" class="palette-swatches"></div>
+          </section>
+        </section>
+      </main>
+    </section>
+
+  </div>
+
+  <script src="incubator.js"></script>
+</body>
+</html>
